@@ -1,6 +1,6 @@
 # Jano: gerenciador de senhas offline
 
-Versão atual: **v47**. Escolha o arquivo do seu aparelho e clique para baixar.
+Versão atual: **v49**. Escolha o arquivo do seu aparelho e clique para baixar.
 
 | Para usar em | Baixe este arquivo | Como instalar |
 |---|---|---|
